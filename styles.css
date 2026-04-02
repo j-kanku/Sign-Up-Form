@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: flex-end;
+    background-color: #b5ccb5;
+    background-image: url(background\ \(2\).jpg);
+    background-size: cover;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 40vw;
+    padding: 40px;
+    background-color: white;
+    height: 100vh;
+    font-family: "Roboto", sans-serif;
+}
+
+.first-layer {
+    text-align: left;
+    font-weight: 500;
+}
+
+.first-row, .second-row, .third-row {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    gap: 4px;
+}
+
+input {
+    width: 200px;
+    height: 30px;
+    border: 1px solid #b5ccb5;
+    border-radius: 12px;
+    padding: 5px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus {
+    border-color: #7aaa7a;
+}
+
+label {
+    color: #3b3b3b;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+hr {
+    margin: 20px 0;
+    border: none;
+    height: 3px;
+    background: linear-gradient(to right, transparent, #b5ccb5, transparent);
+}
+
+.third-layer {
+    margin-top: 20px;
+}
+
+.ca-btn {
+    border-radius: 10px;
+    border: none;
+    padding: 6px 16px;
+    background-color: #b5ccb5;
+    cursor: pointer;
+    font-family: inherit;
+    box-shadow: 0 0 20px #b5ccb5;
+    transition: 0.5s ease;
+}
+
+.ca-btn:hover {
+    transform: scale(1.1);
+    letter-spacing: 3px;
+    box-shadow: 0 0 30px #b5ccb5;
+    font-style: italic;
+}
+
+.third-layer p {
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #3b3b3b;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/*coded by Jesus NK. Kanku*/
